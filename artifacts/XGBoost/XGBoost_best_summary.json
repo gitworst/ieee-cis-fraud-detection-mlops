@@ -1,0 +1,26 @@
+{
+  "model_name": "XGBoost",
+  "best_run_name": "XGBoost_Cleaning_Baseline",
+  "best_config": {
+    "run_name": "XGBoost_Cleaning_Baseline",
+    "stage": "Cleaning",
+    "feature_set": "none",
+    "num_imputer": "median",
+    "encoding": "ordinal",
+    "scaler": false,
+    "selector": "none",
+    "model_name": "XGBoost",
+    "model_params": {
+      "n_estimators": 300,
+      "learning_rate": 0.05,
+      "max_depth": 4,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8,
+      "scale_pos_weight": 38.04724716907458
+    }
+  },
+  "best_cv_valid_auc_mean": 0.8948369794380743,
+  "best_overfit_gap": 0.08371409913366368,
+  "run_id": "c04d0f1a2f374590bececced40b57abe",
+  "model_uri": "models:/m-3d5c335a38b746ab89ddec6318b92c56"
+}

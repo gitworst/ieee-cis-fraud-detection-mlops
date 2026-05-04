@@ -1,0 +1,25 @@
+{
+  "model_name": "LogisticRegression",
+  "best_run_name": "LogisticRegression_Feature_Selection_KBest",
+  "best_config": {
+    "run_name": "LogisticRegression_Feature_Selection_KBest",
+    "stage": "Feature Selection",
+    "feature_set": "basic",
+    "num_imputer": "median",
+    "encoding": "onehot",
+    "max_onehot_categories": 20,
+    "scaler": true,
+    "selector": "kbest",
+    "selector_params": {
+      "k": 150
+    },
+    "model_name": "LogisticRegression",
+    "model_params": {
+      "C": 0.1
+    }
+  },
+  "best_cv_valid_auc_mean": 0.8188905384336844,
+  "best_overfit_gap": 0.04612365650945405,
+  "run_id": "8872c6a3cf9946ec9b780b1aeb7d25be",
+  "model_uri": "models:/m-0041dffd50cf445c8ef23c23b9821f65"
+}

@@ -1,0 +1,27 @@
+{
+  "model_name": "LightGBM",
+  "best_run_name": "LightGBM_Training_Overfit_Candidate",
+  "best_config": {
+    "run_name": "LightGBM_Training_Overfit_Candidate",
+    "stage": "Training",
+    "feature_set": "extended",
+    "num_imputer": "median",
+    "encoding": "ordinal",
+    "scaler": false,
+    "selector": "none",
+    "model_name": "LightGBM",
+    "model_params": {
+      "n_estimators": 900,
+      "learning_rate": 0.05,
+      "num_leaves": 255,
+      "subsample": 1.0,
+      "colsample_bytree": 1.0,
+      "reg_lambda": 0.1,
+      "scale_pos_weight": 38.04724716907458
+    }
+  },
+  "best_cv_valid_auc_mean": 0.8980229644775638,
+  "best_overfit_gap": 0.1019770355224362,
+  "run_id": "cca40e233b3c49fa9c10457726746cdc",
+  "model_uri": "models:/m-085f34b1bfa443db8429cf15d5ea51f7"
+}

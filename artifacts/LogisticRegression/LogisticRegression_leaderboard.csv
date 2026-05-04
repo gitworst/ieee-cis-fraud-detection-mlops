@@ -1,0 +1,5 @@
+run_name,model_name,stage,feature_set,encoding,selector,cv_train_auc_mean,cv_valid_auc_mean,cv_valid_auc_std,overfit_gap
+LogisticRegression_Feature_Selection_KBest,LogisticRegression,Feature Selection,basic,onehot,kbest,0.8650141949431385,0.8188905384336844,0.025853108420728133,0.04612365650945405
+LogisticRegression_Feature_Engineering_Basic,LogisticRegression,Feature Engineering,basic,onehot,none,0.9095529710821826,0.8151834410035874,0.0028951367609844625,0.09436953007859517
+LogisticRegression_Cleaning_Baseline,LogisticRegression,Cleaning,none,onehot,none,0.9092000030588686,0.813180438444125,0.001693977970107896,0.09601956461474359
+LogisticRegression_Training_Tuned_C1,LogisticRegression,Training,basic,onehot,kbest,0.8914327225247638,0.8123224136669038,0.03195412251670332,0.07911030885785997

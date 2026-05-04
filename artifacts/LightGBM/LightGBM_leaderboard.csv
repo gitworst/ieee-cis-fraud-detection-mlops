@@ -1,0 +1,6 @@
+run_name,model_name,stage,feature_set,encoding,selector,cv_train_auc_mean,cv_valid_auc_mean,cv_valid_auc_std,overfit_gap
+LightGBM_Training_Overfit_Candidate,LightGBM,Training,extended,ordinal,none,1.0,0.8980229644775638,0.00026419095943530646,0.1019770355224362
+LightGBM_Feature_Engineering_Extended,LightGBM,Feature Engineering,extended,ordinal,none,0.99999934017914,0.8970709555135565,0.0006032986667096618,0.10292838466558352
+LightGBM_Feature_Selection_Tree,LightGBM,Feature Selection,extended,ordinal,tree,0.9993261361272865,0.8939962954727427,0.004783284400265264,0.10532984065454376
+LightGBM_Feature_Engineering_Basic,LightGBM,Feature Engineering,basic,ordinal,none,0.9997999900882302,0.8912255819275551,0.0012358315922305074,0.1085744081606751
+LightGBM_Cleaning_Baseline,LightGBM,Cleaning,none,ordinal,none,0.9993953066442047,0.8880751527260533,0.004054126714418571,0.11132015391815142

@@ -1,0 +1,5 @@
+run_name,model_name,stage,feature_set,encoding,selector,cv_train_auc_mean,cv_valid_auc_mean,cv_valid_auc_std,overfit_gap
+RandomForest_Training_Overfit_Candidate,RandomForest,Training,extended,ordinal,none,1.0,0.8866118931878691,0.0008261411878890401,0.11338810681213085
+RandomForest_Feature_Selection_Tree,RandomForest,Feature Selection,basic,ordinal,tree,0.9756032895308482,0.8849189520977108,0.005231490751696544,0.09068433743313742
+RandomForest_Feature_Engineering_Basic,RandomForest,Feature Engineering,basic,ordinal,none,0.9688535271813724,0.8804760972103467,0.002580168048674558,0.08837742997102571
+RandomForest_Cleaning_Baseline,RandomForest,Cleaning,none,ordinal,none,0.9123451436315595,0.8764965331472777,0.0004775317444994931,0.035848610484281784

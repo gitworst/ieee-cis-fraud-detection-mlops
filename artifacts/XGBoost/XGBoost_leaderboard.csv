@@ -1,0 +1,6 @@
+run_name,model_name,stage,feature_set,encoding,selector,cv_train_auc_mean,cv_valid_auc_mean,cv_valid_auc_std,overfit_gap
+XGBoost_Cleaning_Baseline,XGBoost,Cleaning,none,ordinal,none,0.978551078571738,0.8948369794380743,0.004174201456906723,0.08371409913366368
+XGBoost_Feature_Engineering_Basic,XGBoost,Feature Engineering,basic,ordinal,none,0.9838134745036249,0.8923254889217263,0.002672087729620909,0.09148798558189863
+XGBoost_Feature_Engineering_Extended,XGBoost,Feature Engineering,extended,ordinal,none,0.9948999156983284,0.8919180606257564,0.003395460056593913,0.10298185507257196
+XGBoost_Feature_Selection_Tree,XGBoost,Feature Selection,extended,ordinal,tree,0.9909845016548073,0.8908087151417643,0.012236446442457305,0.10017578651304304
+XGBoost_Training_Overfit_Candidate,XGBoost,Training,extended,ordinal,none,1.0,0.8704140505218239,0.006714178462887022,0.12958594947817614

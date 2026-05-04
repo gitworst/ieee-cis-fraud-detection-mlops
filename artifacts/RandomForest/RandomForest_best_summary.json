@@ -1,0 +1,24 @@
+{
+  "model_name": "RandomForest",
+  "best_run_name": "RandomForest_Training_Overfit_Candidate",
+  "best_config": {
+    "run_name": "RandomForest_Training_Overfit_Candidate",
+    "stage": "Training",
+    "feature_set": "extended",
+    "num_imputer": "median",
+    "encoding": "ordinal",
+    "scaler": false,
+    "selector": "none",
+    "model_name": "RandomForest",
+    "model_params": {
+      "n_estimators": 200,
+      "max_depth": null,
+      "min_samples_leaf": 1,
+      "max_features": "sqrt"
+    }
+  },
+  "best_cv_valid_auc_mean": 0.8866118931878691,
+  "best_overfit_gap": 0.11338810681213085,
+  "run_id": "5dd77d922bc24552b83a18d48b7a546f",
+  "model_uri": "models:/m-01621ff8bae94b6d8c912ca37efe20b6"
+}
